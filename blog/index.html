@@ -1,0 +1,76 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Blog | Jungblut Robotics</title>
+    <meta name="description"
+        content="Notes and updates from Jungblut Robotics.">
+    <meta name="robots" content="index, follow">
+    <link rel="alternate" type="application/atom+xml" title="Jungblut Robotics Blog" href="/blog/feed.xml">
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts: Syne for headers (geometric, futuristic), Outfit for body (clean, modern) -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Syne:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <a href="/index.html" class="header-left">
+            <img src="/public/jungblut_io_logo.jpg" alt="Jungblut Robotics Logo" class="logo">
+            <div class="company-name">Jungblut <span>Robotics</span></div>
+        </a>
+        <a href="feed.xml" class="header-cta">RSS</a>
+    </header>
+
+    <main class="rs-page">
+        <div class="rs-content">
+            <h1 class="product-name">Blog</h1>
+            <p class="rs-lead">Notes and updates from Jungblut Robotics.</p>
+
+            {% for post in site.posts %}
+            <article class="rs-entry">
+                <p class="rs-meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%B %-d, %Y' }}</time></p>
+                <h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2>
+                <p>{{ post.description | escape }}</p>
+            </article>
+            {% else %}
+            <p class="rs-empty">The first post is on its way.</p>
+            {% endfor %}
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="/public/jungblut_io_logo.jpg" alt="Jungblut Robotics" class="footer-logo">
+                <span class="footer-company">Jungblut Robotics</span>
+            </div>
+
+            <nav class="footer-links">
+                <a href="/research/">Research</a>
+                <a href="/blog/">Blog</a>
+                <a href="/imprint.html">Imprint</a>
+                <a href="mailto:thomas@jungblut.io">Contact</a>
+            </nav>
+
+            <p class="footer-copyright">
+                © 2026 Jungblut Robotics. All rights reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

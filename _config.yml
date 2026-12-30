@@ -1,2 +1,22 @@
+title: Jungblut Robotics Blog
+description: Notes and updates from Jungblut Robotics.
+url: https://jungblut.io
+timezone: Europe/Berlin
+
 include:
  - .well-known
+
+plugins:
+ - jekyll-feed
+
+feed:
+  path: blog/feed.xml
+
+defaults:
+ - scope:
+     path: ""
+     type: posts
+   values:
+     layout: post
+     permalink: /blog/:title/
+     author: Jungblut Robotics
