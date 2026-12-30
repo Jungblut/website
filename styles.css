@@ -1091,6 +1091,137 @@ html:has(.jb-page) {
 }
 
 /* ====================== */
+/* RESEARCH PAGES         */
+/* ====================== */
+html:has(.rs-page) {
+    scroll-snap-type: none;
+}
+
+.rs-page {
+    min-height: calc(100vh - 200px);
+    padding: 9rem 2rem 6rem;
+}
+
+.rs-content {
+    max-width: 760px;
+    margin: 0 auto;
+    overflow-wrap: break-word;
+}
+
+.rs-content h1:not(.product-name) {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    margin-bottom: 1rem;
+}
+
+.rs-content h2 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    margin: 3rem 0 0.75rem;
+}
+
+.rs-content p,
+.rs-content li {
+    line-height: 1.8;
+    color: var(--color-black-soft);
+}
+
+.rs-content p {
+    margin-bottom: 1rem;
+}
+
+.rs-content ul,
+.rs-content ol {
+    padding-left: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.rs-content a:not(.cta-button) {
+    color: var(--color-black);
+    text-underline-offset: 3px;
+}
+
+.rs-content .rs-lead {
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+}
+
+.rs-content .rs-meta,
+.rs-content .rs-authors,
+.rs-content .rs-empty {
+    color: var(--color-gray);
+}
+
+.rs-content .rs-meta {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.rs-entry,
+.rs-empty {
+    border-top: 1px solid var(--color-silver-dark);
+    padding: 2rem 0;
+}
+
+.rs-entry h2 {
+    margin: 0 0 0.5rem;
+}
+
+.rs-entry h2 a:not(:hover) {
+    text-decoration: none;
+}
+
+.rs-links,
+.rs-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+}
+
+.rs-actions {
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.rs-content figure {
+    margin: 2.5rem 0;
+}
+
+.rs-content figure img,
+.rs-content figure video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.rs-content figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    color: var(--color-gray);
+}
+
+.rs-content pre {
+    padding: 1.5rem;
+    overflow-x: auto;
+    background: var(--color-silver);
+    border-radius: 12px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+    .rs-page {
+        padding: 7rem 1.5rem 4rem;
+    }
+}
+
+/* ====================== */
 /* FOOTER                 */
 /* ====================== */
 footer {
