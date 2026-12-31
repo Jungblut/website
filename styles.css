@@ -95,6 +95,26 @@ header {
     box-shadow: 0 6px 20px rgba(0,0,0,0.15);
 }
 
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.header-actions .header-cta {
+    white-space: nowrap;
+}
+
+.header-cta-secondary {
+    background: var(--color-white);
+    color: var(--color-black);
+    box-shadow: inset 0 0 0 1px var(--color-black);
+}
+
+.header-cta-secondary:hover {
+    box-shadow: inset 0 0 0 1px var(--color-black), 0 6px 20px rgba(0,0,0,0.15);
+}
+
 /* ====================== */
 /* HERO SECTION           */
 /* ====================== */
@@ -1399,6 +1419,29 @@ footer {
 }
 
 @media (max-width: 600px) {
+    /* Two buttons need more room than one: tighten the header so they fit */
+    header:has(.header-actions) {
+        padding: 1rem;
+    }
+
+    header:has(.header-actions) .header-left {
+        gap: 0.6rem;
+    }
+
+    header:has(.header-actions) .company-name {
+        font-size: 1rem;
+        line-height: 1.15;
+    }
+
+    .header-actions {
+        gap: 0.4rem;
+    }
+
+    .header-actions .header-cta {
+        padding: 0.5rem 0.8rem;
+        font-size: 0.8rem;
+    }
+
     .hero-tagline {
         font-size: clamp(2rem, 9vw, 3rem);
     }
@@ -1419,3 +1462,11 @@ footer {
     }
 }
 
+
+
+/* Smallest phones: logo only, so both header buttons fit */
+@media (max-width: 340px) {
+    header:has(.header-actions) .company-name {
+        display: none;
+    }
+}
