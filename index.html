@@ -185,27 +185,81 @@
             </div>
 
             <div class="product-content">
-                <span class="product-label">Fleet Connectivity</span>
+                <span class="product-label">Now Post-Quantum Secure</span>
                 <h2 class="product-name">R<sup>3</sup>L1nk</h2>
                 <p class="product-tagline">Robot-to-Robot Relay Link</p>
                 <p class="product-description">
-                    The communication backbone for the robotic age. R³L1nk lets autonomous machines share
-                    perception, coordinate actions, and solve problems together—turning individual Ax1om-powered
-                    robots into a collective intelligence network.
+                    The communication backbone for the robotic age. R³L1nk lets robots in range of each other
+                    find their peers, prove who they are, and exchange encrypted messages—with no central
+                    server in between. It is now secured with post-quantum cryptography, and the Rust client
+                    is open source on GitHub.
                 </p>
                 <div class="product-features">
-                    <span class="feature-tag">Real-time Sync</span>
-                    <span class="feature-tag">Multi-modal Perception</span>
-                    <span class="feature-tag">Edge Computing</span>
-                    <span class="feature-tag">Open Protocol</span>
+                    <span class="feature-tag">Post-Quantum Cryptography</span>
+                    <span class="feature-tag">Peer-to-Peer</span>
+                    <span class="feature-tag">Embedded Rust</span>
+                    <span class="feature-tag">MIT Licensed</span>
                 </div>
-                <a href="https://calendar.app.google/NFAHjasURCFa2EjV9" target="_blank" class="cta-button">
-                    Learn More
+                <a href="https://github.com/Jungblut/r3l1nk-client" target="_blank" rel="noopener" class="cta-button">
+                    View on GitHub
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M5 12h14M12 5l7 7-7 7" />
                     </svg>
                 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- R³L1nk Capabilities Section -->
+    <section class="capabilities-section">
+        <div class="capabilities-header">
+            <h2 class="section-title">How R³L1nk Works</h2>
+            <p class="section-subtitle">Trusted robot-to-robot messaging, without infrastructure</p>
+        </div>
+
+        <div class="capabilities-grid">
+            <div class="capability-card">
+                <div class="capability-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        <path d="M9 12l2 2 4-4" />
+                    </svg>
+                </div>
+                <h3>Post-Quantum Security</h3>
+                <p>Robots authenticate each other with ML-DSA-44 certificates and agree on fresh keys with
+                    ML-KEM-768, both NIST-standardized. ChaCha20-Poly1305 then seals every packet, so traffic
+                    recorded today is protected against the quantum computers of tomorrow.</p>
+            </div>
+
+            <div class="capability-card">
+                <div class="capability-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="5" cy="12" r="3" />
+                        <circle cx="19" cy="12" r="3" />
+                        <path d="M8 12h8" />
+                    </svg>
+                </div>
+                <h3>Direct Peer-to-Peer</h3>
+                <p>Robots discover each other through heartbeats and talk directly, without a server or router.
+                    Large messages are split and reassembled automatically, and new radios plug in behind a
+                    single transport interface.</p>
+            </div>
+
+            <div class="capability-card">
+                <div class="capability-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <rect x="6" y="6" width="12" height="12" rx="2" />
+                        <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+                    </svg>
+                </div>
+                <h3>Built for Microcontrollers</h3>
+                <p>Async <code>no_std</code> Rust with an ESP-NOW transport and a low-memory mode for small chips.
+                    The repository includes an ESP32 example, plus a two-robot demo that runs on your desktop
+                    without any hardware.</p>
             </div>
         </div>
     </section>
