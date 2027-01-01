@@ -44,16 +44,22 @@
         <script>
             (function () {
                 const video = document.getElementById('hero-video');
-                const isMobile = window.innerWidth <= 600;
+                const portrait = window.matchMedia('(orientation: portrait)');
 
-                if (isMobile) {
-                    video.src = 'public/mobile.mp4';
-                } else {
-                    const isHighRes = window.innerWidth >= 1440 || window.devicePixelRatio >= 2;
-                    video.src = isHighRes ? 'public/header_v4.mp4' : 'public/header_v3.mp4';
+                function updateVideo() {
+                    const src = portrait.matches
+                        ? 'public/mobile_v2.mp4'
+                        : 'public/header_v5.mp4';
+
+                    if (video.getAttribute('src') !== src) {
+                        video.src = src;
+                        video.defaultPlaybackRate = 0.75;
+                        video.playbackRate = 0.75;
+                    }
                 }
 
-                video.playbackRate = 0.75;
+                updateVideo();
+                portrait.addEventListener('change', updateVideo);
             })();
         </script>
 
